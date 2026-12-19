@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="NŌVA RELIEF — a considered approach to everyday relaxation.">
+<title>NŌVA RELIEF | Relax. Reset. Recharge.</title>
+<style>
+:root{--ink:#111;--muted:#666;--paper:#fff;--soft:#f3f3f1;--line:#e5e5e5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit}.announcement{background:#111;color:#fff;text-align:center;padding:10px 16px;font-size:11px;letter-spacing:2px}
+header{height:76px;padding:0 max(6%,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-weight:900;letter-spacing:4px;font-size:22px;text-decoration:none}.brand small{display:block;text-align:center;font-size:9px;letter-spacing:6px;margin-top:4px}
+nav{display:flex;gap:26px}nav a{text-decoration:none;font-size:12px;letter-spacing:1px}
+.cart-button,.button{background:#111;color:#fff;border:0;padding:14px 20px;font-weight:700;letter-spacing:1px;text-decoration:none;cursor:pointer;border-radius:2px}
+.hero{background:var(--soft);padding:76px 7%;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.kicker{font-size:11px;letter-spacing:3px;font-weight:bold;color:#777}
+h1{font-size:clamp(42px,6vw,72px);line-height:.98;letter-spacing:-3px;margin:20px 0}
+.hero p,.copy{max-width:520px;color:var(--muted);line-height:1.8}
+.hero-art{min-height:340px;border:1px solid #ddd;background:linear-gradient(145deg,#e8e8e6,#c9c9c7);display:grid;place-items:center;text-align:center;padding:24px}
+.hero-art strong{font-size:54px;letter-spacing:5px}.hero-art span{display:block;font-size:11px;letter-spacing:5px;margin-top:12px}
+section{padding:72px 7%}.section-title{text-align:center;font-size:30px;letter-spacing:-1px;margin:0 0 38px}
+.product{max-width:1040px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.product-art{height:390px;background:var(--soft);display:grid;place-items:center;text-align:center;padding:25px}
+.product-art strong{font-size:34px;letter-spacing:3px}.product-art small{display:block;color:#777;margin-top:12px}
+.product h2{font-size:34px;margin:12px 0}.product p{color:var(--muted);line-height:1.8}
+.price{font-size:28px;font-weight:800;margin:22px 0 6px}.price-note{font-size:12px;color:#777}
+.features{padding:0;list-style:none;line-height:2.1;color:#444;margin:20px 0}.features li:before{content:"— ";color:#888}
+.quantity{display:flex;align-items:center;gap:15px;margin:18px 0}.quantity button{background:white;border:1px solid #ccc;padding:8px 14px;cursor:pointer}
+.add{width:100%;padding:17px;background:#111;color:white;border:0;font-weight:bold;letter-spacing:1px;cursor:pointer}
+.notice{font-size:12px;color:#777;line-height:1.6;margin-top:12px}
+.benefits{background:var(--soft);display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
+.benefits h3{font-size:13px;letter-spacing:1px}.benefits p{font-size:13px;color:#666;line-height:1.7}
+.cart-area{max-width:760px;margin:auto;background:#f7f7f7;padding:26px}.cart-line{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid #ddd;padding:14px 0}
+.cart-line button{border:0;background:none;text-decoration:underline;cursor:pointer}
+.total{display:flex;justify-content:space-between;font-weight:bold;margin-top:20px}
+.checkout{width:100%;margin-top:20px;padding:16px;background:#111;color:white;border:0;font-weight:bold;cursor:pointer}
+.faq{max-width:760px;margin:auto}.faq details{padding:18px 0;border-bottom:1px solid var(--line)}.faq summary{font-weight:bold;cursor:pointer}.faq p{color:#666;line-height:1.7}
+footer{background:#111;color:white;padding:42px 7%;text-align:center}footer p{font-size:12px;color:#aaa;line-height:1.8}
+@media(max-width:720px){nav{display:none}.hero,.product{grid-template-columns:1fr}.hero{padding:52px 7%}.hero-art{min-height:240px}.product-art{height:270px}.benefits{grid-template-columns:1fr}section{padding:52px 7%}header{padding:0 5%}}
+</style>
+</head>
+<body>
+<div class="announcement">NŌVA RELIEF &nbsp;·&nbsp; RELAX. RESET. RECHARGE.</div>
+<header>
+  <a class="brand" href="#" aria-label="Nōva Relief home">NŌVA<small>RELIEF</small></a>
+  <nav aria-label="Main navigation"><a href="#shop">SHOP</a><a href="#about">ABOUT</a><a href="#faq">FAQ</a><a href="mailto:kiirajang.achi@gmail.com">CONTACT</a></nav>
+  <button class="cart-button" onclick="document.getElementById('cart').scrollIntoView()">BAG (<span id="count">0</span>)</button>
+</header>
+
+<main>
+<section class="hero">
+  <div>
+    <div class="kicker">A MORE CONSIDERED EVERYDAY</div>
+    <h1>RELAX.<br>RESET.<br>RECHARGE.</h1>
+    <p>Meet the NŌVA RELIEF neck massager: a compact relaxation product concept for your everyday wind-down routine.</p>
+    <a class="button" href="#shop">EXPLORE THE PRODUCT</a>
+  </div>
+  <div class="hero-art" role="img" aria-label="Placeholder for approved Nōva Relief product photography">
+    <div><strong>NŌVA</strong><span>PRODUCT IMAGE GOES HERE</span></div>
+  </div>
+</section>
+
+<section id="shop">
+  <h2 class="section-title">THE FEATURED PRODUCT</h2>
+  <div class="product">
+    <div class="product-art" role="img" aria-label="Placeholder for the exact supplier product photograph">
+      <div><strong>NŌVA RELIEF</strong><small>Replace with your own sample photo</small></div>
+    </div>
+    <div>
+      <div class="kicker">NŌVA COLLECTION 001</div>
+      <h2>Pulse Neck Massager</h2>
+      <p>A rechargeable neck and shoulder massager. Confirm the exact model's features, instructions, warnings and included accessories with the supplier before publishing detailed claims.</p>
+      <ul class="features">
+        <li>Portable product design</li>
+        <li>Massage settings vary by exact model</li>
+        <li>Read and follow the supplied instructions</li>
+        <li>Product and safety details to be confirmed</li>
+      </ul>
+      <div class="price">$69.95 AUD</div>
+      <div class="price-note">Proposed price. Shipping charges and final total must be clearly shown before payment.</div>
+      <div class="quantity"><button onclick="changeQty(-1)" aria-label="Decrease quantity">−</button><span id="qty">1</span><button onclick="changeQty(1)" aria-label="Increase quantity">+</button></div>
+      <button class="add" onclick="addToCart()">ADD TO BAG</button>
+      <p class="notice" id="notice">Demo store only: checkout is not connected and orders are not being accepted.</p>
+    </div>
+  </div>
+</section>
+
+<section class="benefits" id="about">
+  <div><h3>THOUGHTFUL DESIGN</h3><p>A clean, simple product presentation with clear information.</p></div>
+  <div><h3>HONEST DETAILS</h3><p>Product specifications and delivery estimates will be published only after they are confirmed.</p></div>
+  <div><h3>CUSTOMER CARE</h3><p>Contact us with questions at kiirajang.achi@gmail.com.</p></div>
+</section>
+
+<section id="cart">
+  <h2 class="section-title">YOUR BAG</h2>
+  <div class="cart-area">
+    <div id="items">Your bag is empty.</div>
+    <div class="total"><span>Subtotal</span><span id="total">$0.00 AUD</span></div>
+    <button class="checkout" onclick="checkout()">CHECKOUT</button>
+    <p class="notice" id="checkoutMessage">Checkout is disabled until a payment provider, shipping, returns and product compliance have been set up.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <h2 class="section-title">FREQUENTLY ASKED QUESTIONS</h2>
+  <div class="faq">
+    <details><summary>When will orders open?</summary><p>Orders are not open yet. We are confirming the product, supplier, shipping and safety information first.</p></details>
+    <details><summary>How long does delivery take?</summary><p>Delivery estimates will be added after the supplier confirms tracked shipping to the customer's Australian address.</p></details>
+    <details><summary>What is the returns policy?</summary><p>Australian Consumer Law rights apply. A complete returns and contact policy must be published before sales begin.</p></details>
+    <details><summary>How can I contact NŌVA RELIEF?</summary><p>Email kiirajang.achi@gmail.com.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="brand">NŌVA<small>RELIEF</small></div>
+  <p>RELAX. RESET. RECHARGE.</p>
+  <p>Contact: <a href="mailto:kiirajang.achi@gmail.com">kiirajang.achi@gmail.com</a></p>
+  <p>© 2026 NŌVA RELIEF. All rights reserved.</p>
+</footer>
+
+<script>
+const unitPrice = 69.95;
+let qty = 1, cartQty = 0;
+const money = n => '$' + n.toFixed(2) + ' AUD';
+function changeQty(delta){qty=Math.max(1,qty+delta);document.getElementById('qty').textContent=qty;}
+function addToCart(){cartQty+=qty;document.getElementById('count').textContent=cartQty;renderCart();document.getElementById('notice').textContent='Added to your demo bag. Checkout is not active.';}
+function renderCart(){
+ const items=document.getElementById('items');
+ items.innerHTML='';
+ if(!cartQty){items.textContent='Your bag is empty.';}
+ else{
+  const row=document.createElement('div');row.className='cart-line';
+  const label=document.createElement('span');label.textContent='Pulse Neck Massager × '+cartQty;
+  const remove=document.createElement('button');remove.textContent='Remove';remove.onclick=()=>{cartQty=0;document.getElementById('count').textContent='0';renderCart();};
+  row.append(label,remove);items.append(row);
+ }
+ document.getElementById('total').textContent=money(cartQty*unitPrice);
+}
+function checkout(){document.getElementById('checkoutMessage').textContent=cartQty?'Demo only — no payment has been taken. Checkout will be enabled only after a responsible adult has helped set up compliant payments and fulfilment.':'Your bag is empty.';}
+</script>
+</body>
+</html>
